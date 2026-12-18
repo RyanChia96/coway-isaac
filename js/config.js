@@ -26,7 +26,7 @@ window.SITE = {
      B) Google Tag Manager: fill gtmId, leave googleAds.id "".
         Set up the conversions in GTM from the dataLayer events (see README).
      Never fill both, or every conversion is counted twice. */
-  gtmId: "",                                // e.g. "GTM-ABC1234"
+  gtmId: "GTM-5D852JGR",                    // Google Tag Manager container
   googleAds: {
     id: "",                                 // e.g. "AW-123456789" (Google Ads > Goals > Conversions > tag setup)
     whatsappLabel: "",                      // conversion label for "WhatsApp click", e.g. "AbCdEfGhIjKlMn"
