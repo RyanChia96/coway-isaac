@@ -4,12 +4,12 @@
    ========================================================= */
 window.SITE = {
   brand: "[Brand Name]",                    // e.g. "CleanHome by Ryan"
-  agentName: "[Agent Full Name]",
-  agentId: "[Agent ID]",
+  agentName: "Yap Jenfonte",
+  agentId: "685510",                        // Coway agent code (manager code HM11227 also works for verification)
   ssm: "[SSM No.]",
   address: "[Business address, City, State]",
-  phoneDisplay: "+60 1X-XXX XXXX",
-  phoneE164: "60100000000",                 // digits only, no + (used for wa.me and tel:)
+  phoneDisplay: "+60 14-303 8206",
+  phoneE164: "60143038206",               // digits only, no + (used for wa.me and tel:)
   hours: "Daily, 9:00am – 9:00pm",
   verifyUrl: "https://vr.coway.com.my/",    // Coway's own agent verification page — confirm URL with agent
 

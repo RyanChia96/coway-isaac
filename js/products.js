@@ -23,6 +23,7 @@ window.PRODUCTS = [
   { id: "core-plus", img: "products/core-plus.webp",   cat: "water",   name: "Core Plus",     tag: "",            price: 93,  promo: null, features: ["Under-sink option", "Hot & ambient", "Smart sterilisation"] },
   { id: "ombak", img: "products/ombak.webp",       cat: "water",   name: "Ombak",         tag: "",            price: 90,  promo: null, features: ["Hot, cold & ambient", "Self-sterilising", "Modern look"] },
   { id: "lucy-plus", img: "products/lucy-plus.webp",   cat: "water",   name: "Lucy Plus",     tag: "Ice maker",   price: 150, promo: null, features: ["Built-in ice maker", "Hot, cold & ambient", "Premium"] },
+  { id: "icon-ice", img: "products/icon-ice.webp", cat: "water", name: "Icon Ice", tag: "New", price: 139, promo: null, features: ["Built-in ice maker, large ice tank", "Hot, cold & ambient", "Halal certified"] },
   // Outdoor
   { id: "outdoor-filter", img: "products/outdoor-filter.webp", cat: "outdoor", name: "Outdoor Filter POE-23A", tag: "Promo", price: 108, promo: 20, features: ["304 stainless steel", "Whole-home filtration", "No high pressure needed"] },
   // Air
@@ -32,6 +33,7 @@ window.PRODUCTS = [
   { id: "lombok-3", img: "products/lombok-3.webp",    cat: "air",     name: "Lombok 3",      tag: "",            price: 65,  promo: null, features: ["Living rooms", "Dust sensor", "Low noise"] },
   { id: "noble-2", img: "products/noble-2.webp",     cat: "air",     name: "Noble 2",       tag: "Award-winning", price: 95, promo: null, features: ["Large spaces", "Premium design", "Smart app"] },
   { id: "atrium", img: "products/atrium.webp", cat: "air", name: "Atrium", tag: "New", price: 89, promo: null, features: ["Up to 1,248 sq ft", "Dual-motor, 2-sided suction", "PM1.0 / PM2.5 / PM10 sensor"] },
+  { id: "dehumidifier", img: "products/dehumidifier.webp", cat: "air", name: "Inverter Dehumidifier 39L", tag: "New", price: 74, promo: null, features: ["Removes up to 39L a day", "Inverter, energy saving", "For damp rooms & laundry"] },
   // Appliances
   { id: "bidet", img: "products/bidet.webp",       cat: "appl",    name: "Bidet",         tag: "",            price: 0,   promo: null, features: ["Warm water wash", "Self-cleaning nozzle", "Easy install"] },
   { id: "washer-dryer", img: "products/washer-dryer.webp",cat: "appl",    name: "Washer Dryer",  tag: "",            price: 0,   promo: null, features: ["2-in-1", "Large drum", "Energy saving"] },
@@ -41,4 +43,5 @@ window.PRODUCTS = [
   { id: "massage-chair", img: "products/massage-chair.webp", cat: "home",  name: "Massage Chair", tag: "",            price: 0,   promo: null, features: ["Full body", "Multiple programs", "Rental plan"] },
   // Sleep
   { id: "mattress-ecolite", img: "products/mattress-ecolite.webp", cat: "sleep", name: "Mattress Eco Lite", tag: "", price: 65, promo: null, features: ["Medium firm", "Changeable topper*", "Care service every 4 months"] },
+  { id: "mattress-elite", img: "products/mattress-elite.webp", cat: "sleep", name: "Mattress Elite Series", tag: "New", price: 89, promo: null, features: ["9-zone latex & pocket springs", "Cooling, anti-dust-mite cover", "Mattress care service"] },
 ];
